@@ -2,7 +2,9 @@
 
 Public release assets for the custom Sparkle build hosted at https://github.com/Petruk-code/Sparkle.
 
-Source code remains private. This repository contains installer releases, update metadata, and the Chocolatey package source (`chocolatey/`) so package maintainers can review it.
+**License: GPL-3.0-only** — see [LICENSE](LICENSE).
+
+The primary development repository remains private. This repository contains installer releases, update metadata, and the Chocolatey package source (`chocolatey/`) so package maintainers can review it.
 
 Install with:
 
