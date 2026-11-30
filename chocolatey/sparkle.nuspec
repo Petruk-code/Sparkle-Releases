@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>sparkle-custom</id>
+    <version>2.26.1</version>
+    <packageSourceUrl>https://github.com/Petruk-code/Sparkle-Releases/tree/main/chocolatey</packageSourceUrl>
+    <title>Sparkle</title>
+    <authors>Parcoil</authors>
+    <owners>petruk</owners>
+    <projectUrl>https://getsparkle.net</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Parcoil/Sparkle@2.26.0/resources/sparklelogo.png</iconUrl>
+    <projectSourceUrl>https://github.com/Parcoil/Sparkle</projectSourceUrl>
+    <docsUrl>https://getsparkle.net</docsUrl>
+    <bugTrackerUrl>https://github.com/Parcoil/Sparkle/issues</bugTrackerUrl>
+    <licenseUrl>https://github.com/Parcoil/Sparkle/blob/2.26.0/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <copyright>Copyright 2024-2026 Petruk-code</copyright>
+    <tags>sparkle tweak windows optimization autodesk</tags>
+    <summary>Windows debloat and optimization tool (custom build)</summary>
+    <description>Sparkle is a modern Windows debloat and optimization tool for applying and managing system tweaks. This custom build is based on Sparkle 2.26.0 and adds the Clean Uninstall Autodesk tweak. Installer and auto-update metadata are served from the public Petruk-code/Sparkle-Releases repository.</description>
+    <releaseNotes>Custom build based on Sparkle 2.26.0. Adds the Clean Uninstall Autodesk tweak and points the updater to the public Sparkle-Releases repository.</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\chocolateyinstall.ps1" target="tools" />
+    <file src="tools\chocolateyuninstall.ps1" target="tools" />
+  </files>
+</package>
