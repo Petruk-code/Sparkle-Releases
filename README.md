@@ -9,3 +9,5 @@ Install with:
 ```powershell
 choco install sparkle-custom --version 2.26.1 -y
 ```
+
+The release also includes `sparkle-2.26.1-source.zip`, generated from the private source repository tag `2.26.1`, so recipients of the public GPLv3 binary also receive the Corresponding Source.
