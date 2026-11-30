@@ -1,4 +1,4 @@
-S$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Stop'
 
 $packageName = $env:ChocolateyPackageName
 $softwareName = 'sparkle*'
